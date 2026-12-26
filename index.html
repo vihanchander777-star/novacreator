@@ -4,112 +4,88 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="NovaCreator helps creators plan, create and grow with AI.">
-  <title>NovaCreator — Create. Plan. Grow.</title>
+  <meta name="description" content="NovaCreator — Create. Plan. Grow.">
+  <title>NovaCreator — Creator Studio</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-  <header class="navbar">
-    <a href="#" class="logo">
-      <span class="logo-icon">N</span>
-      NovaCreator
-    </a>
+<header class="navbar">
+  <a href="#" class="logo">NovaCreator</a>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#features">Features</a>
+    <a href="#idea-generator">AI Studio</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
 
-    <nav>
-      <a href="#home">Home</a>
-      <a href="#features">Features</a>
-      <a href="#about">About</a>
-    </nav>
+<main>
+  <section class="hero" id="home">
+    <p class="eyebrow">YOUR AI CREATOR STUDIO</p>
+    <h1>Create smarter.<br>Grow faster.</h1>
+    <p>Plan content, generate ideas and build your creator strategy in one place.</p>
+    <a class="button" href="#idea-generator">Explore AI Studio →</a>
+  </section>
 
-    <a href="#features" class="nav-button">Get Started →</a>
-  </header>
+  <section class="features" id="features">
+    <p class="eyebrow">WHAT YOU CAN DO</p>
+    <h2>Your creator toolkit</h2>
 
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-content">
-        <span class="eyebrow">✦ THE AI CREATOR WORKSPACE</span>
+    <div class="feature-grid">
+      <article class="feature-card">
+        <h3>AI Idea Generator</h3>
+        <p>Discover fresh video concepts for your channel.</p>
+      </article>
+      <article class="feature-card">
+        <h3>Script Studio</h3>
+        <p>Organise your video scripts and storylines.</p>
+      </article>
+      <article class="feature-card">
+        <h3>Title Optimizer</h3>
+        <p>Explore engaging titles for your next upload.</p>
+      </article>
+      <article class="feature-card">
+        <h3>Content Planner</h3>
+        <p>Organise your upcoming content schedule.</p>
+      </article>
+    </div>
+  </section>
 
-        <h1>
-          Create smarter.<br>
-          <span>Grow faster.</span>
-        </h1>
+  <section class="idea-section" id="idea-generator">
+    <p class="eyebrow">AI TOOL 01</p>
+    <h2>AI Idea Generator</h2>
+    <p>Enter your channel topic and generate video concepts.</p>
 
-        <p>
-          Your all-in-one AI workspace to generate ideas,
-          write scripts and build a better content strategy.
-        </p>
+    <div class="generator">
+      <label for="topic">Your channel topic</label>
+      <input id="topic" type="text" placeholder="e.g. Comedy, gaming, technology">
 
-        <div class="hero-buttons">
-          <a href="#features" class="primary-button">
-            Start Creating →
-          </a>
-          <a href="#about" class="secondary-button">
-            Explore Platform
-          </a>
-        </div>
-      </div>
+      <label for="format">Video format</label>
+      <select id="format">
+        <option value="YouTube Shorts">YouTube Shorts</option>
+        <option value="Long-form YouTube videos">Long-form video</option>
+      </select>
 
-      <div class="hero-visual">
-        <div class="visual-card">
-          <div class="visual-icon">✦</div>
-          <h2>Your next big idea starts here.</h2>
-          <p>Ideas · Scripts · Strategy · Growth</p>
-          <div class="visual-orb">N</div>
-        </div>
-      </div>
-    </section>
+      <button class="button" id="generateBtn" type="button">
+        Generate ideas →
+      </button>
 
-    <section class="features" id="features">
-      <div class="section-heading">
-        <span>POWERFUL AI TOOLS</span>
-        <h2>Everything creators need.</h2>
-        <p>One workspace. Endless possibilities.</p>
-      </div>
+      <div id="results" aria-live="polite"></div>
+    </div>
+  </section>
 
-      <div class="feature-grid">
-        <article class="feature-card">
-          <div class="feature-icon">💡</div>
-          <h3>AI Idea Generator</h3>
-          <p>Discover fresh content ideas for your audience.</p>
-        </article>
+  <section class="about" id="about">
+    <p class="eyebrow">ABOUT NOVACREATOR</p>
+    <h2>Your ideas deserve a better workflow.</h2>
+    <p>One workspace to plan, create and organise your content.</p>
+  </section>
+</main>
 
-        <article class="feature-card">
-          <div class="feature-icon">✍️</div>
-          <h3>Script Studio</h3>
-          <p>Turn your ideas into engaging video scripts.</p>
-        </article>
+<footer>
+  <p>© 2026 NovaCreator. Create. Plan. Grow.</p>
+</footer>
 
-        <article class="feature-card">
-          <div class="feature-icon">✦</div>
-          <h3>Title Optimizer</h3>
-          <p>Create compelling titles and descriptions.</p>
-        </article>
-
-        <article class="feature-card">
-          <div class="feature-icon">📅</div>
-          <h3>Content Planner</h3>
-          <p>Organize your publishing schedule.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="about" id="about">
-      <span>YOUR CREATOR JOURNEY</span>
-      <h2>Less planning stress.<br>More creative possibilities.</h2>
-      <p>
-        NovaCreator brings your content workflow
-        together in one intelligent workspace.
-      </p>
-      <a href="#home" class="primary-button">Explore NovaCreator →</a>
-    </section>
-  </main>
-
-  <footer>
-    <a href="#home" class="logo">NovaCreator</a>
-    <p>© 2026 NovaCreator. All rights reserved.</p>
-  </footer>
-
-  <script src="script.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
